@@ -81,8 +81,8 @@ func category(status int) string {
 }
 
 func improved(base, variant int) bool {
-	baseBlocked := base >= 400 || base >= 300
-	variantAllowed := variant >= 200 && variant < 300
+	baseBlocked := base >= 400
+	variantAllowed := variant >= 200 && variant < 400
 	return baseBlocked && variantAllowed
 }
 
